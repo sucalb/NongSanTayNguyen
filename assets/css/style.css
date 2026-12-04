@@ -59,7 +59,7 @@ ul { margin: 0; padding-left: 1.2em; }
 .hd__cart em { font-style: normal; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--soil); color: #fff; font-size: 12px; display: grid; place-items: center; }
 .hd__menu { display: none; border: 0; background: none; cursor: pointer; padding: 4px; }
 .nav { border-top: 1px solid var(--kraft); }
-.nav .wrap { display: flex; gap: 30px; overflow-x: auto; }
+.nav .wrap { display: flex; gap: 26px; overflow-x: auto; }
 .nav a { padding: 11px 0; font-weight: 500; font-size: 15px; white-space: nowrap; border-bottom: 2px solid transparent; }
 .nav a.on { border-color: var(--soil); color: var(--soil); }
 .mnav { position: fixed; inset: 0 30% 0 0; background: var(--paper); z-index: 60; padding: 60px 24px; display: flex; flex-direction: column; transform: translateX(-102%); transition: transform 260ms var(--ease); box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0); }
@@ -88,7 +88,7 @@ ul { margin: 0; padding-left: 1.2em; }
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 .more { margin-top: 36px; }
 
-.shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .shelf__it { display: grid; grid-template-rows: auto auto auto; background: var(--kraft-l); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
 .shelf__it img { aspect-ratio: 16/10; width: 100%; object-fit: cover; transition: transform 300ms var(--ease); }
 .shelf__it b { font: 700 21px/1.2 var(--head); padding: 16px 18px 2px; }

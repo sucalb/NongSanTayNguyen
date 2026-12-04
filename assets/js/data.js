@@ -39,7 +39,23 @@ window.NS = {
    "trang": "trai-cay-say.html",
    "gioiThieu": "Xoài, mít, chuối, cam vùng Tây Nguyên sấy lạnh ở 45°C, giữ màu tự nhiên, ít đường. Không chất bảo quản.",
    "anh": "n53.jpg",
-   "soLuong": 7
+   "soLuong": 10
+  },
+  {
+   "ma": "tuoi",
+   "ten": "Trái cây tươi",
+   "trang": "trai-cay-tuoi.html",
+   "gioiThieu": "Sầu riêng Krông Pắc, bơ 034 Đắk Lắk, chanh dây Gia Lai hái theo đơn, đóng thùng xốp có lót giấy, gửi xe lạnh đi các tỉnh trong 24 – 48 giờ.",
+   "anh": "m5.jpg",
+   "soLuong": 6
+  },
+  {
+   "ma": "tra",
+   "ten": "Trà & thảo mộc",
+   "trang": "tra-thao-moc.html",
+   "gioiThieu": "Trà xanh, ô long Bảo Lộc – Cầu Đất, trà atiso Đà Lạt và trà vỏ cà phê (cascara) sấy tại xưởng.",
+   "anh": "m32.jpg",
+   "soLuong": 4
   },
   {
    "ma": "qua",
@@ -70,6 +86,14 @@ window.NS = {
   {
    "ma": "chu-se",
    "ten": "Chư Sê, Gia Lai"
+  },
+  {
+   "ma": "krong-pac",
+   "ten": "Krông Pắc, Đắk Lắk"
+  },
+  {
+   "ma": "bao-loc",
+   "ten": "Bảo Lộc – Đà Lạt, Lâm Đồng"
   },
   {
    "ma": "ngoai",
@@ -127,7 +151,7 @@ window.NS = {
    ],
    "moTa": [
     "Cà phê nguyên chất Đắk Lắk rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: 100% Robusta, rang vừa, đắng đậm, hậu sô cô la.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN001",
    "cachDung": [
@@ -160,7 +184,7 @@ window.NS = {
    ],
    "moTa": [
     "Robusta Honey sơ chế mật ong rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: Robusta chín đỏ, sơ chế honey, ngọt hậu, ít chua.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN002",
    "cachDung": [
@@ -193,7 +217,7 @@ window.NS = {
    ],
    "moTa": [
     "Arabica Cầu Đất rang sáng rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: 100% Arabica, rang sáng, chua thanh, hương trái cây.",
-    "Nguồn gốc: Cầu Đất, Lâm Đồng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Cầu Đất, Lâm Đồng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN003",
    "cachDung": [
@@ -226,7 +250,7 @@ window.NS = {
    ],
    "moTa": [
     "Culi Robusta hạt tròn rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: Culi Robusta, rang đậm, đậm caffeine.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN004",
    "cachDung": [
@@ -259,7 +283,7 @@ window.NS = {
    ],
    "moTa": [
     "Cà phê phin truyền thống xay sẵn rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: 70% Robusta, 30% Arabica, xay mịn cho phin, đắng vừa.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN005",
    "cachDung": [
@@ -293,7 +317,7 @@ window.NS = {
    ],
    "moTa": [
     "Fine Robusta Ea Tu rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: Fine Robusta, sơ chế ướt, hương hạt, mạch nha.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN006",
    "cachDung": [
@@ -327,7 +351,7 @@ window.NS = {
    ],
    "moTa": [
     "Moka Cầu Đất rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: Arabica Moka, rang vừa, thơm, chua nhẹ.",
-    "Nguồn gốc: Cầu Đất, Lâm Đồng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Cầu Đất, Lâm Đồng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN007",
    "cachDung": [
@@ -360,7 +384,7 @@ window.NS = {
    ],
    "moTa": [
     "Cà phê túi lọc drip rang theo mẻ 12kg mỗi thứ Hai và thứ Năm, giao tới bạn trong vòng 10 ngày sau khi rang. Thành phần: Robusta – Arabica, túi lọc treo ly, pha trong 3 phút.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN008",
    "cachDung": [
@@ -394,7 +418,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt macadamia sấy nứt vỏ được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: macadamia sấy nứt vỏ, kèm dụng cụ tách, béo, giòn.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN009",
    "cachDung": [
@@ -429,7 +453,7 @@ window.NS = {
    ],
    "moTa": [
     "Macca nhân Đắk Lắk được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: nhân macadamia, rang mộc không muối, béo ngậy.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN010",
    "cachDung": [
@@ -463,7 +487,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt điều rang muối size lớn được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: điều W320, rang muối hồng, còn vỏ lụa.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN011",
    "cachDung": [
@@ -498,7 +522,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt điều sấy nguyên vị được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: điều W240, rang mộc, không muối.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN012",
    "cachDung": [
@@ -532,7 +556,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt dẻ cười không tẩy được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: hạt dẻ cười Mỹ, rang muối nhẹ, tách miệng tự nhiên.",
-    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN013",
    "cachDung": [
@@ -565,7 +589,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạnh nhân rang bơ được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: hạnh nhân Mỹ, rang bơ ít muối.",
-    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN014",
    "cachDung": [
@@ -598,7 +622,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt óc chó đỏ được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: óc chó đỏ nhân tím, vỏ mỏng, dễ tách.",
-    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN015",
    "cachDung": [
@@ -631,7 +655,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạnh nhân lõi sấy mộc được rang lại tại xưởng ở Buôn Ma Thuột rồi đóng túi zip khi vừa nguội, nên giòn đến khi mở túi. Thành phần: hạnh nhân lõi, sấy mộc, không muối.",
-    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN016",
    "cachDung": [
@@ -664,7 +688,7 @@ window.NS = {
    ],
    "moTa": [
     "Bột ca cao Đắk Lắk nguyên chất làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: 100% bột ca cao, không đường, không sữa.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN017",
    "cachDung": [
@@ -697,7 +721,7 @@ window.NS = {
    ],
    "moTa": [
     "Bột ca cao sữa pha sẵn làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: bột ca cao, sữa bột, đường mía.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN018",
    "cachDung": [
@@ -730,7 +754,7 @@ window.NS = {
    ],
    "moTa": [
     "Ngòi ca cao (cacao nibs) làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: hạt ca cao lên men, rang, tách vỏ, nghiền mảnh.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN019",
    "cachDung": [
@@ -764,7 +788,7 @@ window.NS = {
    ],
    "moTa": [
     "Hạt ca cao lên men làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: hạt ca cao Trinitario, lên men 6 ngày, phơi nắng.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN020",
    "cachDung": [
@@ -798,7 +822,7 @@ window.NS = {
    ],
    "moTa": [
     "Sô cô la đen 70% làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: ca cao Krông Ana 70%, đường mía, bơ ca cao.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN021",
    "cachDung": [
@@ -831,7 +855,7 @@ window.NS = {
    ],
    "moTa": [
     "Sô cô la đen 85% làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: ca cao 85%, ít đường.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN022",
    "cachDung": [
@@ -864,7 +888,7 @@ window.NS = {
    ],
    "moTa": [
     "Sô cô la ngòi ca cao làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: sô cô la đen 65%, rắc ngòi ca cao.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN023",
    "cachDung": [
@@ -897,7 +921,7 @@ window.NS = {
    ],
    "moTa": [
     "Sô cô la hạt điều làm từ hạt ca cao trồng xen trong vườn cà phê ở Krông Ana, lên men trong thùng gỗ rồi phơi nắng. Thành phần: sô cô la sữa 45%, điều rang Đắk Nông.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN024",
    "cachDung": [
@@ -931,7 +955,7 @@ window.NS = {
    ],
    "moTa": [
     "Mật ong hoa cà phê nguyên chất lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: mật ong hoa cà phê, vụ tháng 2 – 3, màu hổ phách nhạt.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN025",
    "cachDung": [
@@ -965,7 +989,7 @@ window.NS = {
    ],
    "moTa": [
     "Mật ong rừng Yok Đôn lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: mật ong rừng, khai thác tự nhiên, vị đậm, hơi chát.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN026",
    "cachDung": [
@@ -998,7 +1022,7 @@ window.NS = {
    ],
    "moTa": [
     "Mật ong sáp tổ lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: sáp ong nguyên tổ, mật hoa cà phê.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN027",
    "cachDung": [
@@ -1030,7 +1054,7 @@ window.NS = {
    ],
    "moTa": [
     "Mật ong hoa sầu riêng lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: mật ong hoa sầu riêng, vụ tháng 3 – 4.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN028",
    "cachDung": [
@@ -1063,7 +1087,7 @@ window.NS = {
    ],
    "moTa": [
     "Tiêu đen Chư Sê lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: tiêu đen hạt to, phơi nắng, cay thơm.",
-    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN029",
    "cachDung": [
@@ -1089,13 +1113,13 @@ window.NS = {
     "nau-an"
    ],
    "anh": [
-    "n88.jpg",
+    "n86.jpg",
     "n87.jpg",
-    "n88-z.jpg"
+    "n86-z.jpg"
    ],
    "moTa": [
     "Hạt tiêu sạch Đắk Lắk lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: tiêu đen xay mịn, đóng lọ thủy tinh.",
-    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN030",
    "cachDung": [
@@ -1129,7 +1153,7 @@ window.NS = {
    ],
    "moTa": [
     "Tiêu đỏ chín cây lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: tiêu chín đỏ trên cây, hái tay, thơm ngọt.",
-    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN031",
    "cachDung": [
@@ -1161,7 +1185,7 @@ window.NS = {
    ],
    "moTa": [
     "Tiêu sọ trắng lấy trực tiếp từ hộ nuôi ong và vườn tiêu quen của tiệm, đóng chai tại xưởng. Thành phần: tiêu đỏ ngâm bóc vỏ, cay dịu.",
-    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 24 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN032",
    "cachDung": [
@@ -1194,7 +1218,7 @@ window.NS = {
    ],
    "moTa": [
     "Xoài sấy dẻo ít đường sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: xoài cát chín cây, sấy dẻo 45°C, ít đường.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN033",
    "cachDung": [
@@ -1228,7 +1252,7 @@ window.NS = {
    ],
    "moTa": [
     "Xoài sấy không đường sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: xoài keo, sấy lạnh, không thêm đường.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN034",
    "cachDung": [
@@ -1264,7 +1288,7 @@ window.NS = {
    ],
    "moTa": [
     "Trái cây sấy thập cẩm sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: xoài, kiwi, cam, lê, táo.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN035",
    "cachDung": [
@@ -1298,7 +1322,7 @@ window.NS = {
    ],
    "moTa": [
     "Cam sấy lát sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: cam sành, sấy lát mỏng, pha trà, trang trí.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN036",
    "cachDung": [
@@ -1332,7 +1356,7 @@ window.NS = {
    ],
    "moTa": [
     "Mận hậu sấy dẻo ít đường sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: mận hậu, sấy dẻo, ít đường.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN037",
    "cachDung": [
@@ -1359,13 +1383,13 @@ window.NS = {
     "an-vat"
    ],
    "anh": [
+    "m63.jpg",
     "n62.jpg",
-    "n57.jpg",
-    "n62-z.jpg"
+    "m63-z.jpg"
    ],
    "moTa": [
     "Mít sấy giòn nguyên miếng sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: mít Thái chín cây, sấy chân không, giòn, không dầu chiên lại.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN038",
    "cachDung": [
@@ -1392,13 +1416,13 @@ window.NS = {
     "an-vat"
    ],
    "anh": [
-    "n50.jpg",
+    "n61.jpg",
     "n53.jpg",
-    "n50-z.jpg"
+    "n61-z.jpg"
    ],
    "moTa": [
     "Xoài sấy dẻo túi lớn sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: xoài cát, sấy dẻo, túi zip 1kg.",
-    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN039",
    "cachDung": [
@@ -1433,7 +1457,7 @@ window.NS = {
    ],
    "moTa": [
     "Hộp quà Tết Lộc Xuân xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: macadamia, điều, hạt dẻ cười, hạnh nhân, óc chó.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN040",
    "cachDung": [
@@ -1466,7 +1490,7 @@ window.NS = {
    ],
    "moTa": [
     "Hộp quà Cà phê & Mật ong xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: Robusta Honey 500g, mật ong hoa cà phê 500ml.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN041",
    "cachDung": [
@@ -1502,7 +1526,7 @@ window.NS = {
    ],
    "moTa": [
     "Mix 4 loại hạt ăn vặt xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: macadamia, điều, hạnh nhân, óc chó, nho khô.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN042",
    "cachDung": [
@@ -1534,7 +1558,7 @@ window.NS = {
    ],
    "moTa": [
     "Hộp quà Óc chó & Hạnh nhân xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: óc chó vàng 500g, hạnh nhân rang bơ 500g.",
-    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Nhập khẩu, đóng gói tại xưởng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN043",
    "cachDung": [
@@ -1568,7 +1592,7 @@ window.NS = {
    ],
    "moTa": [
     "Bộ quà phin cà phê xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: Robusta rang mộc 500g, phin nhôm, ly sứ.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN044",
    "cachDung": [
@@ -1605,7 +1629,7 @@ window.NS = {
    ],
    "moTa": [
     "Hộp quà giỏ mây hạt dinh dưỡng xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: cà phê, mật ong, macadamia, điều, trái cây sấy, sô cô la, tiêu đỏ.",
-    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN045",
    "cachDung": [
@@ -1639,7 +1663,7 @@ window.NS = {
    ],
    "moTa": [
     "Hộp sô cô la 3 vị xếp trong hộp giấy kraft cứng, có lót rơm giấy và thiệp viết tay. Thành phần: sô cô la 70%, sô cô la 85%, sô cô la ngòi ca cao.",
-    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên túi."
+    "Nguồn gốc: Krông Năng – Krông Ana. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
    ],
    "maSP": "TN046",
    "cachDung": [
@@ -1647,6 +1671,442 @@ window.NS = {
     "Tiệm in lời chúc lên thiệp theo nội dung bạn ghi ở bước đặt hàng."
    ],
    "daBan": 172
+  },
+  {
+   "id": 47,
+   "ma": "sau-rieng-ri6-krong-pac",
+   "loai": "tuoi",
+   "ten": "Sầu riêng Ri6 Krông Pắc",
+   "gia": 145000,
+   "giaCu": 0,
+   "goi": "1kg",
+   "vung": "krong-pac",
+   "tp": [
+    "sầu riêng Ri6",
+    "cơm vàng, hạt lép",
+    "chín tự nhiên, không ủ thuốc"
+   ],
+   "dung": [
+    "an-vat",
+    "bieu-tang"
+   ],
+   "anh": [
+    "m5.jpg",
+    "m2.jpg",
+    "m5-z.jpg"
+   ],
+   "moTa": [
+    "Sầu riêng Ri6 Krông Pắc hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: sầu riêng Ri6, cơm vàng, hạt lép, chín tự nhiên, không ủ thuốc.",
+    "Nguồn gốc: Krông Pắc, Đắk Lắk. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN047",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 239
+  },
+  {
+   "id": 48,
+   "ma": "sau-rieng-monthong-dak-lak",
+   "loai": "tuoi",
+   "ten": "Sầu riêng Monthong Đắk Lắk",
+   "gia": 165000,
+   "giaCu": 0,
+   "goi": "1kg",
+   "vung": "krong-pac",
+   "tp": [
+    "sầu riêng Monthong",
+    "cơm dày, ít xơ",
+    "cắt cuống khi chín già"
+   ],
+   "dung": [
+    "an-vat",
+    "bieu-tang"
+   ],
+   "anh": [
+    "m2.jpg",
+    "m8.jpg",
+    "m2-z.jpg"
+   ],
+   "moTa": [
+    "Sầu riêng Monthong Đắk Lắk hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: sầu riêng Monthong, cơm dày, ít xơ, cắt cuống khi chín già.",
+    "Nguồn gốc: Krông Pắc, Đắk Lắk. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN048",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 306
+  },
+  {
+   "id": 49,
+   "ma": "bo-034-dak-lak",
+   "loai": "tuoi",
+   "ten": "Bơ 034 Đắk Lắk",
+   "gia": 65000,
+   "giaCu": 75000,
+   "goi": "1kg",
+   "vung": "bmt",
+   "tp": [
+    "bơ 034 trái dài",
+    "dẻo, béo, ít xơ",
+    "2 – 3 trái/kg"
+   ],
+   "dung": [
+    "an-kieng",
+    "an-vat"
+   ],
+   "anh": [
+    "m15.jpg",
+    "m14.jpg",
+    "m15-z.jpg"
+   ],
+   "moTa": [
+    "Bơ 034 Đắk Lắk hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: bơ 034 trái dài, dẻo, béo, ít xơ, 2 – 3 trái/kg.",
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN049",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 373
+  },
+  {
+   "id": 50,
+   "ma": "bo-sap-booth",
+   "loai": "tuoi",
+   "ten": "Bơ sáp Booth",
+   "gia": 55000,
+   "giaCu": 0,
+   "goi": "1kg",
+   "vung": "bmt",
+   "tp": [
+    "bơ sáp Booth",
+    "vỏ xanh, cơm vàng"
+   ],
+   "dung": [
+    "an-kieng",
+    "an-vat"
+   ],
+   "anh": [
+    "m10.jpg",
+    "m11.jpg",
+    "m10-z.jpg"
+   ],
+   "moTa": [
+    "Bơ sáp Booth hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: bơ sáp Booth, vỏ xanh, cơm vàng.",
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN050",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 440
+  },
+  {
+   "id": 51,
+   "ma": "chanh-day-tim-gia-lai",
+   "loai": "tuoi",
+   "ten": "Chanh dây tím Gia Lai",
+   "gia": 45000,
+   "giaCu": 0,
+   "goi": "1kg",
+   "vung": "chu-se",
+   "tp": [
+    "chanh dây tím",
+    "chua thanh, thơm",
+    "12 – 15 trái/kg"
+   ],
+   "dung": [
+    "pha-uong"
+   ],
+   "anh": [
+    "m18.jpg",
+    "m19.jpg",
+    "m18-z.jpg"
+   ],
+   "moTa": [
+    "Chanh dây tím Gia Lai hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: chanh dây tím, chua thanh, thơm, 12 – 15 trái/kg.",
+    "Nguồn gốc: Chư Sê, Gia Lai. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN051",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 87
+  },
+  {
+   "id": 52,
+   "ma": "mit-thai-mui-vang",
+   "loai": "tuoi",
+   "ten": "Mít Thái múi vàng",
+   "gia": 39000,
+   "giaCu": 0,
+   "goi": "1kg",
+   "vung": "dnong",
+   "tp": [
+    "mít Thái",
+    "múi dày, giòn ngọt",
+    "bóc sẵn múi theo yêu cầu"
+   ],
+   "dung": [
+    "an-vat"
+   ],
+   "anh": [
+    "m67.jpg",
+    "m64.jpg",
+    "m67-z.jpg"
+   ],
+   "moTa": [
+    "Mít Thái múi vàng hái từ vườn quen của tiệm khi đủ độ già, đóng thùng ngay trong ngày và gửi xe lạnh. Thành phần: mít Thái, múi dày, giòn ngọt, bóc sẵn múi theo yêu cầu.",
+    "Nguồn gốc: Đắk Nông. Hạn dùng 5 – 7 ngày kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN052",
+   "cachDung": [
+    "Sầu riêng, mít: để nơi thoáng, ăn khi múi mềm và thơm; bơ: để nhiệt độ phòng 2 – 3 ngày cho chín rồi cho vào ngăn mát.",
+    "Trái hư, dập khi nhận: chụp ảnh gửi Zalo, tiệm gửi bù trong đơn sau."
+   ],
+   "daBan": 154
+  },
+  {
+   "id": 53,
+   "ma": "tra-xanh-bao-loc",
+   "loai": "tra",
+   "ten": "Trà xanh Bảo Lộc",
+   "gia": 120000,
+   "giaCu": 0,
+   "goi": "200g",
+   "vung": "bao-loc",
+   "tp": [
+    "chè xanh 1 tôm 2 lá",
+    "sao tay",
+    "nước xanh, hậu ngọt"
+   ],
+   "dung": [
+    "pha-uong",
+    "bieu-tang"
+   ],
+   "anh": [
+    "m32.jpg",
+    "m28.jpg",
+    "m32-z.jpg"
+   ],
+   "moTa": [
+    "Trà xanh Bảo Lộc sao và đóng gói theo mẻ nhỏ, túi có van một chiều để giữ hương. Thành phần: chè xanh 1 tôm 2 lá, sao tay, nước xanh, hậu ngọt.",
+    "Nguồn gốc: Bảo Lộc – Đà Lạt, Lâm Đồng. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN053",
+   "cachDung": [
+    "Trà xanh: 5g trà, 200ml nước 80°C, hãm 2 phút; atiso, cascara: nước sôi, hãm 5 phút.",
+    "Đậy kín túi sau khi dùng, để nơi khô, tránh mùi mạnh."
+   ],
+   "daBan": 221
+  },
+  {
+   "id": 54,
+   "ma": "tra-o-long-cau-dat",
+   "loai": "tra",
+   "ten": "Trà ô long Cầu Đất",
+   "gia": 260000,
+   "giaCu": 290000,
+   "goi": "200g",
+   "vung": "bao-loc",
+   "tp": [
+    "ô long Kim Tuyên",
+    "vò viên",
+    "hương sữa nhẹ"
+   ],
+   "dung": [
+    "pha-uong",
+    "bieu-tang"
+   ],
+   "anh": [
+    "m26.jpg",
+    "m33.jpg",
+    "m26-z.jpg"
+   ],
+   "moTa": [
+    "Trà ô long Cầu Đất sao và đóng gói theo mẻ nhỏ, túi có van một chiều để giữ hương. Thành phần: ô long Kim Tuyên, vò viên, hương sữa nhẹ.",
+    "Nguồn gốc: Bảo Lộc – Đà Lạt, Lâm Đồng. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN054",
+   "cachDung": [
+    "Trà xanh: 5g trà, 200ml nước 80°C, hãm 2 phút; atiso, cascara: nước sôi, hãm 5 phút.",
+    "Đậy kín túi sau khi dùng, để nơi khô, tránh mùi mạnh."
+   ],
+   "daBan": 288
+  },
+  {
+   "id": 55,
+   "ma": "tra-atiso-da-lat",
+   "loai": "tra",
+   "ten": "Trà atiso Đà Lạt",
+   "gia": 95000,
+   "giaCu": 0,
+   "goi": "200g",
+   "vung": "bao-loc",
+   "tp": [
+    "bông atiso sấy thái lát",
+    "không đường"
+   ],
+   "dung": [
+    "pha-uong",
+    "an-kieng"
+   ],
+   "anh": [
+    "m37.jpg",
+    "m36.jpg",
+    "m37-z.jpg"
+   ],
+   "moTa": [
+    "Trà atiso Đà Lạt sao và đóng gói theo mẻ nhỏ, túi có van một chiều để giữ hương. Thành phần: bông atiso sấy thái lát, không đường.",
+    "Nguồn gốc: Bảo Lộc – Đà Lạt, Lâm Đồng. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN055",
+   "cachDung": [
+    "Trà xanh: 5g trà, 200ml nước 80°C, hãm 2 phút; atiso, cascara: nước sôi, hãm 5 phút.",
+    "Đậy kín túi sau khi dùng, để nơi khô, tránh mùi mạnh."
+   ],
+   "daBan": 355
+  },
+  {
+   "id": 56,
+   "ma": "tra-vo-ca-phe-cascara",
+   "loai": "tra",
+   "ten": "Trà vỏ cà phê cascara",
+   "gia": 110000,
+   "giaCu": 0,
+   "goi": "200g",
+   "vung": "bmt",
+   "tp": [
+    "vỏ trái cà phê chín đỏ",
+    "phơi khô",
+    "vị trái cây sấy, ít caffeine"
+   ],
+   "dung": [
+    "pha-uong"
+   ],
+   "anh": [
+    "m69.jpg",
+    "m74.jpg",
+    "m69-z.jpg"
+   ],
+   "moTa": [
+    "Trà vỏ cà phê cascara sao và đóng gói theo mẻ nhỏ, túi có van một chiều để giữ hương. Thành phần: vỏ trái cà phê chín đỏ, phơi khô, vị trái cây sấy, ít caffeine.",
+    "Nguồn gốc: Buôn Ma Thuột. Hạn dùng 12 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN056",
+   "cachDung": [
+    "Trà xanh: 5g trà, 200ml nước 80°C, hãm 2 phút; atiso, cascara: nước sôi, hãm 5 phút.",
+    "Đậy kín túi sau khi dùng, để nơi khô, tránh mùi mạnh."
+   ],
+   "daBan": 422
+  },
+  {
+   "id": 57,
+   "ma": "dau-tay-say-deo-da-lat",
+   "loai": "say",
+   "ten": "Dâu tây sấy dẻo Đà Lạt",
+   "gia": 135000,
+   "giaCu": 0,
+   "goi": "500g",
+   "vung": "bao-loc",
+   "tp": [
+    "dâu tây Đà Lạt",
+    "sấy dẻo",
+    "chua ngọt"
+   ],
+   "dung": [
+    "an-vat",
+    "lam-banh"
+   ],
+   "anh": [
+    "m43.jpg",
+    "m45.jpg",
+    "m43-z.jpg"
+   ],
+   "moTa": [
+    "Dâu tây sấy dẻo Đà Lạt sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: dâu tây Đà Lạt, sấy dẻo, chua ngọt.",
+    "Nguồn gốc: Bảo Lộc – Đà Lạt, Lâm Đồng. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN057",
+   "cachDung": [
+    "Ăn trực tiếp hoặc ngâm sữa chua, trộn granola.",
+    "Sau khi mở túi, dùng trong 30 ngày; để ngăn mát để giữ độ dẻo."
+   ],
+   "daBan": 69
+  },
+  {
+   "id": 58,
+   "ma": "chuoi-say-gion",
+   "loai": "say",
+   "ten": "Chuối sấy giòn",
+   "gia": 55000,
+   "giaCu": 0,
+   "goi": "500g",
+   "vung": "dnong",
+   "tp": [
+    "chuối sứ",
+    "sấy giòn",
+    "không đường"
+   ],
+   "dung": [
+    "an-vat"
+   ],
+   "anh": [
+    "m60.jpg",
+    "m59.jpg",
+    "m60-z.jpg"
+   ],
+   "moTa": [
+    "Chuối sấy giòn sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: chuối sứ, sấy giòn, không đường.",
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN058",
+   "cachDung": [
+    "Ăn trực tiếp hoặc ngâm sữa chua, trộn granola.",
+    "Sau khi mở túi, dùng trong 30 ngày; để ngăn mát để giữ độ dẻo."
+   ],
+   "daBan": 136
+  },
+  {
+   "id": 59,
+   "ma": "khoai-lang-mat-say-deo",
+   "loai": "say",
+   "ten": "Khoai lang mật sấy dẻo",
+   "gia": 69000,
+   "giaCu": 0,
+   "goi": "500g",
+   "vung": "dnong",
+   "tp": [
+    "khoai lang mật",
+    "nướng rồi sấy dẻo",
+    "không đường"
+   ],
+   "dung": [
+    "an-vat",
+    "an-kieng"
+   ],
+   "anh": [
+    "m57.jpg",
+    "m55.jpg",
+    "m57-z.jpg"
+   ],
+   "moTa": [
+    "Khoai lang mật sấy dẻo sấy lạnh ở 45°C trong 14 – 18 giờ để giữ màu và vị trái chín. Thành phần: khoai lang mật, nướng rồi sấy dẻo, không đường.",
+    "Nguồn gốc: Đắk Nông. Hạn dùng 6 tháng kể từ ngày đóng gói in trên bao bì."
+   ],
+   "maSP": "TN059",
+   "cachDung": [
+    "Ăn trực tiếp hoặc ngâm sữa chua, trộn granola.",
+    "Sau khi mở túi, dùng trong 30 ngày; để ngăn mát để giữ độ dẻo."
+   ],
+   "daBan": 203
   }
  ]
 };
