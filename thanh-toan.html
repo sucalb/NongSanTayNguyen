@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi"><!-- InstanceBegin template="/Templates/nong-san.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Thanh toán – Nông sản Tây Nguyên</title>
+<meta name="description" content="Nông sản Tây Nguyên – cà phê Buôn Ma Thuột, macca, ca cao, mật ong hoa cà phê, tiêu Chư Sê và trái cây sấy. Rang và đóng gói tại Đắk Lắk, giao toàn quốc.">
+<!-- InstanceEndEditable -->
+<meta name="theme-color" content="#7a2e17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600&family=Be+Vietnam+Pro:wght@400;500;700&family=Oswald:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.png">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Giao toàn quốc · miễn phí giao cho đơn từ 500.000đ</span><span>Gọi / Zalo: <a href="tel:0905232303">0905 23 23 03</a></span></div></div>
+<header class="hd"><div class="wrap hd__in">
+  <a class="hd__logo" href="index.html"><img src="assets/img/logo-nong-san.png" alt="Nông sản Tây Nguyên" width="210" height="56"></a>
+  <form class="hd__search search" action="tim-kiem.html" method="get" autocomplete="off" role="search">
+    <input id="q" name="q" placeholder="Tìm cà phê, macca, mật ong…" aria-label="Tìm sản phẩm"><button type="submit" aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
+    <div class="suggest" id="suggest"></div>
+  </form>
+  <a class="hd__cart" href="gio-hang.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span>Giỏ hàng</span><em data-count>0</em></a>
+  <button class="hd__menu" type="button" data-act="menu" aria-label="Mở danh mục" aria-expanded="false" aria-controls="mnav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+<nav class="nav" aria-label="Danh mục sản phẩm"><div class="wrap"><a href="ca-phe.html">Cà phê</a><a href="hat-dinh-duong.html">Hạt dinh dưỡng</a><a href="ca-cao.html">Ca cao & sô cô la</a><a href="mat-ong-ho-tieu.html">Mật ong & hồ tiêu</a><a href="trai-cay-say.html">Trái cây sấy</a><a href="hop-qua.html">Hộp quà đặc sản</a></div></nav></header>
+<nav class="mnav" id="mnav" aria-label="Danh mục trên điện thoại">
+  <button type="button" data-act="close" aria-label="Đóng">×</button>
+  <a href="index.html">Trang chủ</a>
+  <a href="ca-phe.html">Cà phê</a>
+  <a href="hat-dinh-duong.html">Hạt dinh dưỡng</a>
+  <a href="ca-cao.html">Ca cao & sô cô la</a>
+  <a href="mat-ong-ho-tieu.html">Mật ong & hồ tiêu</a>
+  <a href="trai-cay-say.html">Trái cây sấy</a>
+  <a href="hop-qua.html">Hộp quà đặc sản</a>
+  <a href="tim-kiem.html">Tất cả sản phẩm</a>
+  <a href="gio-hang.html">Giỏ hàng (<span data-count>0</span>)</a>
+</nav>
+<!-- InstanceBeginEditable name="content" -->
+<main id="page" data-page="checkout">
+  <div class="wrap">
+    <nav class="crumb crumb--dark" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><a href="gio-hang.html">Giỏ hàng</a>Thanh toán</nav>
+    <h1 class="page-h" id="coTitle">Thanh toán</h1>
+    <p class="steps" id="steps"><span>Giỏ hàng</span>›<span class="on">Thông tin giao hàng</span>›<span>Hoàn tất</span></p>
+    <div id="coView"><div class="co">
+      <form id="coForm" novalidate>
+        <input type="hidden" name="code">
+        <section class="panel"><h2>Người nhận</h2>
+          <div class="f2"><div class="f"><label for="name">Họ và tên</label><input id="name" name="name" autocomplete="name"><small class="err"></small></div>
+          <div class="f"><label for="phone">Số điện thoại</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"><small class="err"></small></div></div>
+          <div class="f"><label for="email">Email (không bắt buộc)</label><input id="email" name="email" type="email" autocomplete="email"><small class="err"></small></div>
+          <div class="f2"><div class="f"><label for="province">Tỉnh / thành</label><select id="province" name="province"><option value="">Chọn tỉnh / thành</option><option data-zone="dl">Đắk Lắk</option><option data-zone="tn">Đắk Nông</option><option data-zone="tn">Gia Lai</option><option data-zone="tn">Kon Tum</option><option data-zone="tn">Lâm Đồng</option><option data-zone="x">TP. Hồ Chí Minh</option><option data-zone="x">Hà Nội</option><option data-zone="x">Đà Nẵng</option><option data-zone="x">Khánh Hòa</option><option data-zone="x">Bình Dương</option><option data-zone="x">Đồng Nai</option><option data-zone="x">Cần Thơ</option><option data-zone="x">Hải Phòng</option><option data-zone="x">Tỉnh khác</option></select><small class="err"></small></div>
+          <div class="f"><label for="district">Quận / huyện, phường / xã</label><input id="district" name="district"><small class="err"></small></div></div>
+          <div class="f"><label for="address">Số nhà, tên đường</label><input id="address" name="address" autocomplete="street-address"><small class="err"></small></div>
+          <div class="f"><label for="note">Ghi chú (giờ nhận, lời chúc in trên thiệp hộp quà…)</label><input id="note" name="note"></div>
+        </section>
+        <section class="panel pay"><h2>Cách giao</h2>
+          <label><input type="radio" name="ship" value="std" checked><span>Giao tiêu chuẩn<small>2 – 4 ngày, nội tỉnh Đắk Lắk trong ngày hoặc hôm sau</small></span></label>
+          <label><input type="radio" name="ship" value="fast"><span>Giao nhanh (+25.000đ)<small>1 – 2 ngày, chỉ nhận đơn đặt trước 15:00</small></span></label>
+        </section>
+        <section class="panel pay"><h2>Thanh toán</h2>
+          <label><input type="radio" name="pay" value="Thanh toán khi nhận hàng" checked><span>Thanh toán khi nhận hàng (COD)<small>Được mở hộp kiểm tra trước khi trả tiền</small></span></label>
+          <label><input type="radio" name="pay" value="Chuyển khoản"><span>Chuyển khoản ngân hàng<small>Tiệm gửi hàng ngay khi nhận được tiền</small></span></label>
+          <div class="bank" id="bank" hidden>Vietcombank · STK 0461 0023 2303 · NONG SAN TAY NGUYEN<br>Nội dung chuyển khoản: số điện thoại người nhận</div>
+          <label><input type="radio" name="pay" value="Ví MoMo"><span>Ví MoMo<small>Tiệm gửi mã QR qua Zalo sau khi gọi xác nhận đơn</small></span></label>
+        </section>
+      </form>
+      <aside class="co-side card" id="coSum"></aside>
+    </div></div>
+  </div>
+</main>
+<!-- InstanceEndEditable -->
+<footer class="ft">
+  <div class="wrap ft__cols">
+    <div>
+      <a class="ft__logo" href="index.html"><img src="assets/img/logo-nong-san-trang.png" alt="Nông sản Tây Nguyên"></a>
+      <p>Xưởng rang và đóng gói ở Buôn Ma Thuột. Nhập hàng trực tiếp từ các hộ trồng cà phê, macca, ca cao, tiêu và nuôi ong quanh Đắk Lắk, Đắk Nông, Gia Lai, Lâm Đồng.</p>
+      <form id="newsForm" novalidate><input name="email" type="email" placeholder="Email nhận tin mùa vụ" aria-label="Email"><button type="submit">Gửi</button></form>
+      <p class="ft__msg" id="newsMsg" role="status"></p>
+    </div>
+    <div><h4>Sản phẩm</h4><ul>
+        <li><a href="ca-phe.html">Cà phê</a></li>
+        <li><a href="hat-dinh-duong.html">Hạt dinh dưỡng</a></li>
+        <li><a href="ca-cao.html">Ca cao & sô cô la</a></li>
+        <li><a href="mat-ong-ho-tieu.html">Mật ong & hồ tiêu</a></li>
+        <li><a href="trai-cay-say.html">Trái cây sấy</a></li>
+        <li><a href="hop-qua.html">Hộp quà đặc sản</a></li>
+    </ul></div>
+    <div><h4>Mua hàng</h4><ul>
+        <li><a href="tim-kiem.html">Tất cả sản phẩm</a></li>
+        <li><a href="gio-hang.html">Giỏ hàng</a></li>
+        <li><a href="thanh-toan.html">Thanh toán</a></li>
+    </ul></div>
+    <div><h4>Liên hệ</h4><ul>
+        <li>Đường Y Moan, TP. Buôn Ma Thuột, Đắk Lắk</li>
+        <li>Gọi / Zalo: 0905 23 23 03</li>
+        <li>7:30 – 20:00, cả cuối tuần</li>
+        <li>Thanh toán khi nhận hàng, chuyển khoản, MoMo</li>
+    </ul></div>
+  </div>
+  <div class="ft__bot"><div class="wrap">© 2026 Nông sản Tây Nguyên · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21, đề 2303</div></div>
+</footer>
+<aside class="added" id="added" aria-live="polite" aria-label="Đã thêm vào giỏ hàng"></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+<!-- InstanceEnd --></html>
