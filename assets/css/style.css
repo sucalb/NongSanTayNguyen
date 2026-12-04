@@ -1,7 +1,7 @@
 /* ===== Nông sản Tây Nguyên – túi kraft & đất đỏ bazan ===== */
 :root {
   --soil: #8a3518; --soil-d: #66240e; --bean: #2b1a12; --leaf: #3d5a2a;
-  --kraft: #eadcc2; --kraft-l: #f6efe2; --paper: #fffdf8; --line: #dccbac;
+  --kraft: #eadcc2; --kraft-l: #f6efe2; --paper: #fff; --line: #dccbac;
   --ink: #2b1a12; --mute: #6e5c4b; --ok: #3d5a2a; --bad: #b3261e;
   --head: "Lora", Georgia, serif; --body: "Be Vietnam Pro", system-ui, sans-serif; --tag: "Oswald", "Arial Narrow", sans-serif;
   --ease: cubic-bezier(.23, 1, .32, 1);
@@ -73,7 +73,7 @@ ul { margin: 0; padding-left: 1.2em; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(43, 26, 18, .92) 0%, rgba(43, 26, 18, .6) 55%, rgba(43, 26, 18, .1)); z-index: 1; }
 .hero__in { position: relative; z-index: 2; padding: 96px 0 88px; max-width: 1200px; }
 .hero .label { color: #e9c79a; }
-.hero h1 { font-size: clamp(34px, 4.6vw, 58px); max-width: 15ch; margin-top: 14px; }
+.hero h1 { font-size: clamp(34px, 4.6vw, 58px); max-width: 15ch; }
 .hero__lead { max-width: 52ch; margin-top: 18px; font-size: 17px; color: #f1e6d4; }
 .hero__search { display: flex; max-width: 520px; margin-top: 28px; background: #fff; padding: 4px; border-radius: 4px; }
 .hero__search input { flex: 1; min-width: 0; border: 0; outline: 0; padding: 0 14px; color: var(--ink); }
