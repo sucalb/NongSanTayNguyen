@@ -27,15 +27,20 @@
   function sizesOf(p) {
     if (p.loai === "qua" || !/^\d+(g|ml)$/.test(p.goi)) return [{ k: "1", t: p.goi, x: 1 }];
     var n = parseInt(p.goi, 10), u = p.goi.replace(/\d+/, "");
+    if (u === "g") {
+      // giá theo gram, gói nhỏ hơn gói gốc +10% (công đóng gói), gói lớn hơn −5%
+      return [100, 300, 500, 1000].concat(n).filter(function (g, i, a) { return a.indexOf(g) === i; }).sort(function (a, b) { return a - b; })
+        .map(function (g) { return { k: g === n ? "1" : "g" + g, t: g >= 1000 ? g / 1000 + "kg" : g + "g", x: g / n * (g < n ? 1.1 : g > n ? .95 : 1) }; });
+    }
     return [{ k: "1", t: p.goi, x: 1 }, { k: "2", t: (n * 2 >= 1000 ? n * 2 / 1000 + (u === "g" ? "kg" : " lít") : n * 2 + u), x: 1.9 }];
   }
   function extrasOf(p) { return p.loai === "qua" ? [{ k: "thiep", t: "In thiệp lời chúc", g: 0 }] : [{ k: "hop", t: "Đóng hộp quà kraft", g: 30000 }]; }
   function unitPrice(p, sizeK, extras) {
-    var s = sizesOf(p).filter(function (x) { return x.k === sizeK; })[0] || sizesOf(p)[0];
+    var s = sizesOf(p).filter(function (x) { return x.k === sizeK; })[0] || sizesOf(p).filter(function (x) { return x.k === "1"; })[0];
     return Math.round(p.gia * s.x / 1000) * 1000 + extrasOf(p).filter(function (e) { return extras.indexOf(e.k) > -1; }).reduce(function (a, e) { return a + e.g; }, 0);
   }
   function noteOf(p, sizeK, extras) {
-    var s = sizesOf(p).filter(function (x) { return x.k === sizeK; })[0] || sizesOf(p)[0];
+    var s = sizesOf(p).filter(function (x) { return x.k === sizeK; })[0] || sizesOf(p).filter(function (x) { return x.k === "1"; })[0];
     return ["Gói " + s.t].concat(extrasOf(p).filter(function (e) { return extras.indexOf(e.k) > -1; }).map(function (e) { return e.t; })).join(", ");
   }
 
@@ -222,7 +227,7 @@
         '<p class="info__lead">' + esc(p.moTa[0]) + "</p>" +
         '<dl class="spec"><div><dt>Vùng</dt><dd>' + esc(vungOf(p.vung).ten) + "</dd></div><div><dt>Quy cách</dt><dd>" + esc(p.goi) + "</dd></div></dl>" +
         '<fieldset class="opt"><legend>Quy cách gói</legend><div class="tickets">' +
-        sizes.map(function (s, i) { return '<label><input type="radio" name="size" value="' + s.k + '"' + (i ? "" : " checked") + "><span>" + s.t + "</span></label>"; }).join("") + "</div></fieldset>" +
+        sizes.map(function (s, i) { return '<label><input type="radio" name="size" value="' + s.k + '"' + (s.k === "1" ? " checked" : "") + "><span>" + s.t + "</span></label>"; }).join("") + "</div></fieldset>" +
         '<fieldset class="opt"><legend>Thêm</legend><div class="tickets">' +
         extras.map(function (x) { return '<label><input type="checkbox" name="extra" value="' + x.k + '"' + (x.g === 0 ? " checked" : "") + "><span>" + x.t + "<small>" + (x.g ? "+" + money(x.g) : "miễn phí") + "</small></span></label>"; }).join("") + "</div></fieldset>" +
         '<div class="buy"><div class="qty"><button type="button" data-step="-1" aria-label="Bớt một">−</button><input id="qty" type="number" min="1" max="50" value="1" aria-label="Số lượng"><button type="button" data-step="1" aria-label="Thêm một">+</button></div>' +
